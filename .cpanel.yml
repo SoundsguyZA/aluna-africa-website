@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/alunaam0n0t0/public_html/
+    - /bin/cp -R index.html $DEPLOYPATH
+    - /bin/cp -R assets $DEPLOYPATH 2>/dev/null || true
+    - /bin/cp -R css $DEPLOYPATH 2>/dev/null || true
+    - /bin/cp -R js $DEPLOYPATH 2>/dev/null || true
